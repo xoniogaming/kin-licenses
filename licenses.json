@@ -1,4 +1,12 @@
 {
-  "servers": [],
-  "issued": "2026-12-10T00:16:42Z"
+  "servers": [
+    {
+      "name": "Kin live",
+      "ip": "e87a1113071f3288df03a531092ec65880d878b409896010bc2e19c31a826a79",
+      "plugins": [
+        "KinPhone"
+      ]
+    }
+  ],
+  "issued": "2026-12-10T08:49:32Z"
 }
