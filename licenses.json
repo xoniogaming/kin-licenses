@@ -13,7 +13,14 @@
       "plugins": [
         "KinPhone"
       ]
+    },
+    {
+      "name": "udark",
+      "ip": "e87a1113071f3288df03a531092ec65880d878b409896010bc2e19c31a826a79",
+      "plugins": [
+        "UDarkPhone"
+      ]
     }
   ],
-  "issued": "2026-12-11T04:36:45Z"
+  "issued": "2026-12-23T06:13:15Z"
 }
